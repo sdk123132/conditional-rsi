@@ -1,0 +1,41 @@
+{
+  "experiment": "C6",
+  "independent_implementation": true,
+  "scope": "three out-of-family rational worlds; same budget/info",
+  "verdict": "B2_GENERALIZATION_BOUNDED",
+  "worlds": {
+    "c6_denom_shift_world": {
+      "gain": 0.0,
+      "new_mae": 10.819642857143,
+      "new_probes": [
+        6.0
+      ],
+      "old_mae": 10.819642857143,
+      "old_probes": [
+        6.0
+      ]
+    },
+    "c6_far_pole_world": {
+      "gain": 0.0,
+      "new_mae": 10.618948412698,
+      "new_probes": [
+        6.0
+      ],
+      "old_mae": 10.618948412698,
+      "old_probes": [
+        6.0
+      ]
+    },
+    "c6_quad_numerator_world": {
+      "gain": 0.0,
+      "new_mae": 8.633928571429,
+      "new_probes": [
+        6.0
+      ],
+      "old_mae": 8.633928571429,
+      "old_probes": [
+        6.0
+      ]
+    }
+  }
+}

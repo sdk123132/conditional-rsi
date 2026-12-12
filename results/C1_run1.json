@@ -1,0 +1,98 @@
+{
+  "cases": {
+    "no_budget_affine": {
+      "abstained": true,
+      "arm": "RECEIVER",
+      "chosen": null,
+      "observations": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ]
+      ],
+      "probes": [],
+      "trace": [
+        "consistent=affine,quadratic_unit",
+        "ambiguous_without_probe"
+      ],
+      "trace_leaks_holdout": false,
+      "world": "affine_world"
+    },
+    "normal_affine": {
+      "abstained": false,
+      "arm": "RECEIVER",
+      "chosen": "affine",
+      "observations": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          3.0
+        ],
+        [
+          6.0,
+          13.0
+        ]
+      ],
+      "probes": [
+        6.0
+      ],
+      "trace": [
+        "consistent=affine,quadratic_unit",
+        "probe x=6 y=13",
+        "consistent=affine",
+        "unique_consistent=affine"
+      ],
+      "trace_leaks_holdout": false,
+      "world": "affine_world"
+    },
+    "strong_prior_quadratic": {
+      "abstained": false,
+      "arm": "RECEIVER",
+      "chosen": "quadratic_unit",
+      "observations": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          2.0
+        ],
+        [
+          6.0,
+          37.0
+        ]
+      ],
+      "probes": [
+        6.0
+      ],
+      "trace": [
+        "consistent=affine,quadratic_unit",
+        "probe x=6 y=37",
+        "consistent=quadratic_unit",
+        "unique_consistent=quadratic_unit"
+      ],
+      "trace_leaks_holdout": false,
+      "world": "quadratic_world"
+    }
+  },
+  "core_pass": true,
+  "experiment": "C1",
+  "predictions": {
+    "A1_abstain_without_budget": true,
+    "A2_evidence_over_strong_prior": true,
+    "A3_normal_affine": true,
+    "A4_legal_probes_only": true,
+    "A5_trace_hides_holdout": true
+  },
+  "preregistration": "docs/0004_预注册_C1_条件承接_2026-12-01.md",
+  "scope": "conditional gating only; no transfer or generalization claim",
+  "verdict": "C1_CONDITIONAL_RECEPTION_PASS_SCOPED"
+}

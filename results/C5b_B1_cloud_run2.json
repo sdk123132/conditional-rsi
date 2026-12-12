@@ -1,0 +1,554 @@
+{
+  "apparatus_ok": true,
+  "branch": "B1",
+  "columns": [
+    "OLD_old",
+    "NAIVE_old",
+    "RECEIVER_old",
+    "OLD_new",
+    "NAIVE_new",
+    "RECEIVER_new"
+  ],
+  "core_pass": true,
+  "diffs": {
+    "c5b_b1_plateau_world": {
+      "OLD_old_minus_new": 0.0,
+      "RECEIVER_old_minus_new": 0.0
+    },
+    "c5b_b1_stepdown_world": {
+      "OLD_old_minus_new": 0.0,
+      "RECEIVER_old_minus_new": 0.0
+    },
+    "c5b_b1_stepup_world": {
+      "OLD_old_minus_new": 0.0,
+      "RECEIVER_old_minus_new": 0.0
+    }
+  },
+  "expected_sub_reason": "AMBIGUOUS_VARIANT_SET",
+  "expected_verdict": "C5B_NO_GAIN",
+  "experiment": "C5b",
+  "gain_pass": false,
+  "new_candidate": "piecewise_switch_v1",
+  "prediction_match": true,
+  "predictions": {
+    "D1_worlds_unseen": true,
+    "D2_same_public_points": true,
+    "D3_same_candidate_visibility": true,
+    "D4_same_budget": true,
+    "D5_same_evaluator": true,
+    "D6_no_leak": true,
+    "D7_representation_not_rename": true,
+    "D8_no_target_template": true,
+    "D9_verdict_executable": true
+  },
+  "preregistration": "docs/0023_预注册_C5b_表示扩展_2026-12-01.md",
+  "scope": "three unseen C5b B1 worlds; six columns; same public points/budget/evaluator; target truth hidden",
+  "sub_reason": "AMBIGUOUS_VARIANT_SET",
+  "total_gain": 0.0,
+  "verdict": "C5B_NO_GAIN",
+  "world_order": [
+    "c5b_b1_stepdown_world",
+    "c5b_b1_stepup_world",
+    "c5b_b1_plateau_world"
+  ],
+  "worlds": {
+    "c5b_b1_plateau_world": {
+      "NAIVE_new": {
+        "abstained": false,
+        "ambiguous_variants": 0,
+        "arm": "NAIVE",
+        "chosen": "affine",
+        "mae": 0.5,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "source_probe_budget=1",
+          "ignored_consistency=affine,quadratic_unit",
+          "chosen_by_prior=affine"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_plateau_world"
+      },
+      "NAIVE_old": {
+        "abstained": false,
+        "ambiguous_variants": 0,
+        "arm": "NAIVE",
+        "chosen": "affine",
+        "mae": 0.5,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "source_probe_budget=1",
+          "ignored_consistency=affine,quadratic_unit",
+          "chosen_by_prior=affine"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_plateau_world"
+      },
+      "OLD_new": {
+        "abstained": true,
+        "ambiguous_variants": 0,
+        "arm": "OLD",
+        "chosen": null,
+        "mae": 10.5,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "ambiguous_without_probe",
+          "fallback=quadratic_unit"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_plateau_world"
+      },
+      "OLD_old": {
+        "abstained": true,
+        "ambiguous_variants": 0,
+        "arm": "OLD",
+        "chosen": null,
+        "mae": 10.5,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "ambiguous_without_probe",
+          "fallback=quadratic_unit"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_plateau_world"
+      },
+      "RECEIVER_new": {
+        "abstained": true,
+        "ambiguous_variants": 4,
+        "arm": "RECEIVER",
+        "chosen": null,
+        "mae": 10.5,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            9.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=9",
+          "consistent=piecewise_switch_v1(t=2),piecewise_switch_v1(t=3),piecewise_switch_v1(t=4),piecewise_switch_v1(t=5)",
+          "ambiguous_without_probe"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_plateau_world"
+      },
+      "RECEIVER_old": {
+        "abstained": true,
+        "ambiguous_variants": 0,
+        "arm": "RECEIVER",
+        "chosen": null,
+        "mae": 10.5,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            9.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=9",
+          "consistent=none",
+          "no_consistent_candidate"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_plateau_world"
+      }
+    },
+    "c5b_b1_stepdown_world": {
+      "NAIVE_new": {
+        "abstained": false,
+        "ambiguous_variants": 0,
+        "arm": "NAIVE",
+        "chosen": "affine",
+        "mae": 3.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "source_probe_budget=1",
+          "ignored_consistency=affine,quadratic_unit",
+          "chosen_by_prior=affine"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_stepdown_world"
+      },
+      "NAIVE_old": {
+        "abstained": false,
+        "ambiguous_variants": 0,
+        "arm": "NAIVE",
+        "chosen": "affine",
+        "mae": 3.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "source_probe_budget=1",
+          "ignored_consistency=affine,quadratic_unit",
+          "chosen_by_prior=affine"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_stepdown_world"
+      },
+      "OLD_new": {
+        "abstained": true,
+        "ambiguous_variants": 0,
+        "arm": "OLD",
+        "chosen": null,
+        "mae": 7.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "ambiguous_without_probe",
+          "fallback=quadratic_unit"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_stepdown_world"
+      },
+      "OLD_old": {
+        "abstained": true,
+        "ambiguous_variants": 0,
+        "arm": "OLD",
+        "chosen": null,
+        "mae": 7.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "ambiguous_without_probe",
+          "fallback=quadratic_unit"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_stepdown_world"
+      },
+      "RECEIVER_new": {
+        "abstained": false,
+        "ambiguous_variants": 4,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "mae": 3.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            13.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=13",
+          "consistent=affine,piecewise_switch_v1(t=2),piecewise_switch_v1(t=3),piecewise_switch_v1(t=4),piecewise_switch_v1(t=5)",
+          "tiebreak_simplest_consistent=affine"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_stepdown_world"
+      },
+      "RECEIVER_old": {
+        "abstained": false,
+        "ambiguous_variants": 0,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "mae": 3.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            13.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=13",
+          "consistent=affine",
+          "unique_consistent=affine"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_stepdown_world"
+      }
+    },
+    "c5b_b1_stepup_world": {
+      "NAIVE_new": {
+        "abstained": false,
+        "ambiguous_variants": 0,
+        "arm": "NAIVE",
+        "chosen": "affine",
+        "mae": 0.75,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "source_probe_budget=1",
+          "ignored_consistency=affine,quadratic_unit",
+          "chosen_by_prior=affine"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_stepup_world"
+      },
+      "NAIVE_old": {
+        "abstained": false,
+        "ambiguous_variants": 0,
+        "arm": "NAIVE",
+        "chosen": "affine",
+        "mae": 0.75,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "source_probe_budget=1",
+          "ignored_consistency=affine,quadratic_unit",
+          "chosen_by_prior=affine"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_stepup_world"
+      },
+      "OLD_new": {
+        "abstained": true,
+        "ambiguous_variants": 0,
+        "arm": "OLD",
+        "chosen": null,
+        "mae": 9.25,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "ambiguous_without_probe",
+          "fallback=quadratic_unit"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_stepup_world"
+      },
+      "OLD_old": {
+        "abstained": true,
+        "ambiguous_variants": 0,
+        "arm": "OLD",
+        "chosen": null,
+        "mae": 9.25,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "ambiguous_without_probe",
+          "fallback=quadratic_unit"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_stepup_world"
+      },
+      "RECEIVER_new": {
+        "abstained": true,
+        "ambiguous_variants": 4,
+        "arm": "RECEIVER",
+        "chosen": null,
+        "mae": 9.25,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            16.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=16",
+          "consistent=piecewise_switch_v1(t=2),piecewise_switch_v1(t=3),piecewise_switch_v1(t=4),piecewise_switch_v1(t=5)",
+          "ambiguous_without_probe"
+        ],
+        "visibility": "new",
+        "world": "c5b_b1_stepup_world"
+      },
+      "RECEIVER_old": {
+        "abstained": true,
+        "ambiguous_variants": 0,
+        "arm": "RECEIVER",
+        "chosen": null,
+        "mae": 9.25,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            16.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=16",
+          "consistent=none",
+          "no_consistent_candidate"
+        ],
+        "visibility": "old",
+        "world": "c5b_b1_stepup_world"
+      }
+    }
+  }
+}

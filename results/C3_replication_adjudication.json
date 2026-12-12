@@ -1,0 +1,30 @@
+{
+  "base": "results/C3_run1.json",
+  "base_sha256": "9813b6e689c08087513c656aa9a8093f3ba23c792db8b21286b3aa041b51cfeb",
+  "byte_identical_to_base": true,
+  "core_pass": true,
+  "diffs": {
+    "c3_affine_world": 10.0,
+    "c3_const_world": 0.0,
+    "c3_quadratic_world": 0.0
+  },
+  "double_build_identical": true,
+  "gate": "C3",
+  "predictions": {
+    "D1_strict_improvement": true,
+    "D2_all_non_negative": true,
+    "D3_total_positive": true,
+    "D4_budget_info_matched": true,
+    "D5_active_improvement": true,
+    "D6_independent_replication": true,
+    "D7_contract_tests_green": true,
+    "D8_append_only": true
+  },
+  "replication": "results/C3_replication.json",
+  "replication_sha256": "9813b6e689c08087513c656aa9a8093f3ba23c792db8b21286b3aa041b51cfeb",
+  "scope": "independent re-derivation of the frozen C3 readout; byte + value identical; append-only; no C4 claim",
+  "total_diff": 10.0,
+  "unit": "C3-2 独立复现",
+  "value_identical_to_base": true,
+  "verdict": "C3_POSITIVE_TRANSFER_SCOPED"
+}

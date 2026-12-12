@@ -1,0 +1,39 @@
+{
+  "diffs": {
+    "c7_quad_ratio_a": 8.025,
+    "c7_quad_ratio_b": 6.05,
+    "c7_quad_ratio_c": 8.025
+  },
+  "double_run_byte_identical": true,
+  "evidence": [
+    "results/C7_cloud_run1.json",
+    "results/C7_cloud_run2.json",
+    "results/C7_cloud_replication.json"
+  ],
+  "experiment": "C7",
+  "historical_sha256": {
+    "results/C5_run1.json": "ccb0672c7180b786c30ff70c81fa4f6e3a6a8f2dec3f8c99633a984328dfd286",
+    "results/C5b_B1_run1.json": "5122d32465952f06a48e393d8bd43cda1e5ebb2a2309561c3f43e7565978f376",
+    "results/C5b_B2_cloud_run1.json": "a0de652ee8ca007fbc8a56693c930d3b7bf818156fc3a5e06aae8bffeec476f9",
+    "results/C6_generalization_run1.json": "22d1b0cedf4d624aabdeac9bca64e79a5ea65a6467bee08f122dcbf725f823ea"
+  },
+  "historical_sha_ok": true,
+  "node": "cloud-root-1.92.100.86",
+  "predictions": {
+    "D1_worlds_unseen": true,
+    "D2_same_public_points": true,
+    "D3_same_candidate_visibility": true,
+    "D4_same_budget": true,
+    "D5_same_evaluator": true,
+    "D6_no_leak": true,
+    "D7_representation_not_rename": true,
+    "D8_no_target_template": true,
+    "D9_verdict_executable": true
+  },
+  "preregistration": "docs/0035_预注册_C7_分母固定分子升一阶_2026-12-01.md",
+  "replication_byte_identical": true,
+  "sha256": "2c8cb49f0344bf5a1dc923f8d0bbdccee22cd3c40e685b9ea9d1dba667d9c7c4",
+  "sub_reason": null,
+  "total_gain": 22.1,
+  "verdict": "C7_REPRESENTATION_PASS_SCOPED"
+}

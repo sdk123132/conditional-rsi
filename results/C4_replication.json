@@ -1,0 +1,212 @@
+{
+  "core_pass": true,
+  "diffs": {
+    "c4_affine_world": 0.0,
+    "c4_offset_world": 10.0,
+    "c4_quadratic_world": 0.0
+  },
+  "experiment": "C4",
+  "generations": [
+    "G0-parent",
+    "G1-descendant"
+  ],
+  "predictions": {
+    "E1_descendant_better": true,
+    "E2_all_non_negative": true,
+    "E3_quality_not_retention": true,
+    "E4_budget_info_matched": true,
+    "E5_multigen_strict": true
+  },
+  "preregistration": "docs/0014_预注册_C4家系与多代冻结_2026-12-01.md",
+  "scope": "three unseen worlds; two generations (G0 parent, G1 descendant); strict gain on one; all non-negative; same budget/info; no C5 claim",
+  "total_diff": 10.0,
+  "verdict": "C4_CORE_PASS_AWAITING_PROCESS",
+  "worlds": {
+    "c4_affine_world": {
+      "DESCENDANT": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            5.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            -7.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=-7",
+          "consistent=affine",
+          "unique_consistent=affine"
+        ],
+        "world": "c4_affine_world"
+      },
+      "PARENT": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            5.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            -7.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=-7",
+          "consistent=affine",
+          "unique_consistent=affine"
+        ],
+        "world": "c4_affine_world"
+      }
+    },
+    "c4_offset_world": {
+      "DESCENDANT": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "offset",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            3.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=offset,affine,quadratic_unit",
+          "probe x=6 y=3",
+          "consistent=offset,affine",
+          "tiebreak_simplest_consistent=offset"
+        ],
+        "world": "c4_offset_world"
+      },
+      "PARENT": {
+        "abstained": true,
+        "arm": "RECEIVER",
+        "chosen": null,
+        "mae": 10.0,
+        "observations": [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            3.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=offset,affine,quadratic_unit",
+          "probe x=6 y=3",
+          "consistent=offset,affine",
+          "ambiguous_without_probe"
+        ],
+        "world": "c4_offset_world"
+      }
+    },
+    "c4_quadratic_world": {
+      "DESCENDANT": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "quadratic_unit",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            6.0,
+            27.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=27",
+          "consistent=quadratic_unit",
+          "unique_consistent=quadratic_unit"
+        ],
+        "world": "c4_quadratic_world"
+      },
+      "PARENT": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "quadratic_unit",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            3.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            6.0,
+            27.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=27",
+          "consistent=quadratic_unit",
+          "unique_consistent=quadratic_unit"
+        ],
+        "world": "c4_quadratic_world"
+      }
+    }
+  }
+}

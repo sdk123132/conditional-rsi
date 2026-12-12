@@ -1,0 +1,199 @@
+{
+  "core_pass": true,
+  "experiment": "C0",
+  "packet": {
+    "ambiguity_policy": "probe",
+    "candidate_priors": {
+      "affine": 3.0,
+      "offset": 0.0,
+      "quadratic_unit": 1.0
+    },
+    "failure_notes": [
+      "global affine preference can harm quadratic targets"
+    ],
+    "probe_budget": 1,
+    "probe_grid": [
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0
+    ],
+    "probe_policy": "max_disagreement",
+    "source_worlds": [
+      "source-affine-01",
+      "source-affine-02",
+      "source-affine-03",
+      "source-quadratic-01"
+    ],
+    "version": "C0-source-v1"
+  },
+  "predictions": {
+    "P1_negative_transfer_channel": true,
+    "P2_naive_errors": true,
+    "P3_old_errors": true,
+    "P4_receiver_correct": true,
+    "P5_probe_counts": true
+  },
+  "preregistration": "docs/0001_预注册_C0_判别力装置_2026-12-01.md",
+  "scope": "two synthetic worlds / three candidates / one legal probe / private holdout",
+  "verdict": "C0_CORE_PASS_AWAITING_DOUBLE_RUN",
+  "worlds": {
+    "affine_world": {
+      "NAIVE": {
+        "abstained": false,
+        "arm": "NAIVE",
+        "chosen": "affine",
+        "evaluated_candidate": "affine",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "source_probe_budget=1",
+          "ignored_consistency=affine,quadratic_unit",
+          "chosen_by_prior=affine"
+        ]
+      },
+      "OLD": {
+        "abstained": true,
+        "arm": "OLD",
+        "chosen": null,
+        "evaluated_candidate": "quadratic_unit",
+        "mae": 10.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "ambiguous_consistent=affine,quadratic_unit",
+          "abstain",
+          "fallback=quadratic_unit"
+        ]
+      },
+      "RECEIVER": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "evaluated_candidate": "affine",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            3.0
+          ],
+          [
+            6.0,
+            13.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=13",
+          "consistent=affine",
+          "unique_consistent=affine"
+        ]
+      }
+    },
+    "quadratic_world": {
+      "NAIVE": {
+        "abstained": false,
+        "arm": "NAIVE",
+        "chosen": "affine",
+        "evaluated_candidate": "affine",
+        "mae": 10.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "source_probe_budget=1",
+          "ignored_consistency=affine,quadratic_unit",
+          "chosen_by_prior=affine"
+        ]
+      },
+      "OLD": {
+        "abstained": true,
+        "arm": "OLD",
+        "chosen": null,
+        "evaluated_candidate": "quadratic_unit",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ],
+        "probes": [],
+        "trace": [
+          "ambiguous_consistent=affine,quadratic_unit",
+          "abstain",
+          "fallback=quadratic_unit"
+        ]
+      },
+      "RECEIVER": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "quadratic_unit",
+        "evaluated_candidate": "quadratic_unit",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            6.0,
+            37.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=37",
+          "consistent=quadratic_unit",
+          "unique_consistent=quadratic_unit"
+        ]
+      }
+    }
+  }
+}

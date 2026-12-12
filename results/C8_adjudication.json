@@ -1,0 +1,51 @@
+{
+  "audit_byte_identical": true,
+  "audit_sha256": "11a2b81ed3d3af982265f8b4882456f36946f7776be37441d8fe3342271bc40f",
+  "branch_pass": {
+    "E1": true,
+    "E2": true,
+    "E3": true
+  },
+  "branch_verdicts": {
+    "E1": "C8_BRANCH_PASS_SCOPED",
+    "E2": "C8_BRANCH_PASS_SCOPED",
+    "E3": "C8_BRANCH_PASS_SCOPED"
+  },
+  "cross_regression": false,
+  "double_run_byte_identical": true,
+  "evidence": [
+    "results/C8_run1.json",
+    "results/C8_run2.json",
+    "results/C8_replication.json",
+    "results/C8_out_of_family.json",
+    "results/C8_adjudication.json"
+  ],
+  "experiment": "C8",
+  "gate_pass": true,
+  "gate_verdict": "C8_GAIN_PASS_SCOPED",
+  "historical_sha256": {
+    "results/C5_run1.json": "ccb0672c7180b786c30ff70c81fa4f6e3a6a8f2dec3f8c99633a984328dfd286",
+    "results/C5b_B1_run1.json": "5122d32465952f06a48e393d8bd43cda1e5ebb2a2309561c3f43e7565978f376",
+    "results/C5b_B2_cloud_run1.json": "a0de652ee8ca007fbc8a56693c930d3b7bf818156fc3a5e06aae8bffeec476f9",
+    "results/C6_generalization_run1.json": "22d1b0cedf4d624aabdeac9bca64e79a5ea65a6467bee08f122dcbf725f823ea",
+    "results/C7_out_of_family.json": "0caf29ed940da7c0312d547b407f49a631b3e2218072aa26319169da7e2d3508",
+    "results/C7_run1.json": "2c8cb49f0344bf5a1dc923f8d0bbdccee22cd3c40e685b9ea9d1dba667d9c7c4"
+  },
+  "historical_sha_ok": true,
+  "node": "local windows",
+  "out_of_family_verdict": "C8_GENERALIZATION_BOUNDED",
+  "portfolio_verdict": "C8_PORTFOLIO_PASSED_SCOPED",
+  "predictions_all_true": {
+    "E1": true,
+    "E2": true,
+    "E3": true
+  },
+  "preregistration": "docs/0037_预注册_C8_族外失败形状新表示_2026-12-01.md",
+  "replication_byte_identical": true,
+  "sha256": "b7c90c8e95420bed129377feed46b728918d9c8edfb78f2919e8d878d08d9ea9",
+  "total_gain": {
+    "E1": 11.103391271853,
+    "E2": 30.259432147092,
+    "E3": 28.484027777778
+  }
+}

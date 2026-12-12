@@ -1,0 +1,411 @@
+{
+  "core_pass": true,
+  "expected_verdict": "C5_SATURATED_AFTER_G1",
+  "experiment": "C5",
+  "further_gain": false,
+  "gen_diffs": {
+    "c5_affine_world": {
+      "G0_to_G1": 0.0,
+      "G1_to_G2": 0.0,
+      "G2_to_G3": 0.0
+    },
+    "c5_offset_world": {
+      "G0_to_G1": 10.0,
+      "G1_to_G2": 0.0,
+      "G2_to_G3": 0.0
+    },
+    "c5_quadratic_world": {
+      "G0_to_G1": 0.0,
+      "G1_to_G2": 0.0,
+      "G2_to_G3": 0.0
+    }
+  },
+  "generations": [
+    "G0",
+    "G1",
+    "G2",
+    "G3"
+  ],
+  "prediction_match": true,
+  "predictions": {
+    "D1_budget_info_matched": true,
+    "D2_g1_improves_over_g0": true,
+    "D3_g2_not_worse_than_g1": true,
+    "D4_g3_not_worse_than_g2": true,
+    "D5_saturated_after_g1": true
+  },
+  "preregistration": "docs/0019_预注册_C5_多代持续增长_2026-12-01.md",
+  "regression": false,
+  "scope": "three unseen C5 worlds; G0-G3; same budget/info; compounding vs saturation",
+  "total_g1_gain": 10.0,
+  "total_g3_gain": 10.0,
+  "verdict": "C5_SATURATED_AFTER_G1",
+  "worlds": {
+    "c5_affine_world": {
+      "G0": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -1.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            6.0,
+            17.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=17",
+          "consistent=affine",
+          "unique_consistent=affine"
+        ],
+        "world": "c5_affine_world"
+      },
+      "G1": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -1.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            6.0,
+            17.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=17",
+          "consistent=affine",
+          "unique_consistent=affine"
+        ],
+        "world": "c5_affine_world"
+      },
+      "G2": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -1.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            6.0,
+            17.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=17",
+          "consistent=affine",
+          "unique_consistent=affine"
+        ],
+        "world": "c5_affine_world"
+      },
+      "G3": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "affine",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -1.0
+          ],
+          [
+            1.0,
+            2.0
+          ],
+          [
+            6.0,
+            17.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=17",
+          "consistent=affine",
+          "unique_consistent=affine"
+        ],
+        "world": "c5_affine_world"
+      }
+    },
+    "c5_offset_world": {
+      "G0": {
+        "abstained": true,
+        "arm": "RECEIVER",
+        "chosen": null,
+        "mae": 10.0,
+        "observations": [
+          [
+            0.0,
+            -4.0
+          ],
+          [
+            1.0,
+            -4.0
+          ],
+          [
+            6.0,
+            -4.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=offset,affine,quadratic_unit",
+          "probe x=6 y=-4",
+          "consistent=offset,affine",
+          "ambiguous_without_probe"
+        ],
+        "world": "c5_offset_world"
+      },
+      "G1": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "offset",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -4.0
+          ],
+          [
+            1.0,
+            -4.0
+          ],
+          [
+            6.0,
+            -4.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=offset,affine,quadratic_unit",
+          "probe x=6 y=-4",
+          "consistent=offset,affine",
+          "tiebreak_simplest_consistent=offset"
+        ],
+        "world": "c5_offset_world"
+      },
+      "G2": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "offset",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -4.0
+          ],
+          [
+            1.0,
+            -4.0
+          ],
+          [
+            6.0,
+            -4.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=offset,affine,quadratic_unit",
+          "probe x=6 y=-4",
+          "consistent=offset,affine",
+          "tiebreak_simplest_consistent=offset"
+        ],
+        "world": "c5_offset_world"
+      },
+      "G3": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "offset",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -4.0
+          ],
+          [
+            1.0,
+            -4.0
+          ],
+          [
+            6.0,
+            -4.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=offset,affine,quadratic_unit",
+          "probe x=6 y=-4",
+          "consistent=offset,affine",
+          "tiebreak_simplest_consistent=offset"
+        ],
+        "world": "c5_offset_world"
+      }
+    },
+    "c5_quadratic_world": {
+      "G0": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "quadratic_unit",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -2.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            6.0,
+            46.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=46",
+          "consistent=quadratic_unit",
+          "unique_consistent=quadratic_unit"
+        ],
+        "world": "c5_quadratic_world"
+      },
+      "G1": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "quadratic_unit",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -2.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            6.0,
+            46.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=46",
+          "consistent=quadratic_unit",
+          "unique_consistent=quadratic_unit"
+        ],
+        "world": "c5_quadratic_world"
+      },
+      "G2": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "quadratic_unit",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -2.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            6.0,
+            46.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=46",
+          "consistent=quadratic_unit",
+          "unique_consistent=quadratic_unit"
+        ],
+        "world": "c5_quadratic_world"
+      },
+      "G3": {
+        "abstained": false,
+        "arm": "RECEIVER",
+        "chosen": "quadratic_unit",
+        "mae": 0.0,
+        "observations": [
+          [
+            0.0,
+            -2.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            6.0,
+            46.0
+          ]
+        ],
+        "probes": [
+          6.0
+        ],
+        "trace": [
+          "consistent=affine,quadratic_unit",
+          "probe x=6 y=46",
+          "consistent=quadratic_unit",
+          "unique_consistent=quadratic_unit"
+        ],
+        "world": "c5_quadratic_world"
+      }
+    }
+  }
+}

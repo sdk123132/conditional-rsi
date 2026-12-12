@@ -1,0 +1,32 @@
+{
+  "apparatus_ok": true,
+  "branch": "B1",
+  "double_run_byte_identical": true,
+  "execution_node": "local Windows (C5b-1); cloud C5b-2 pending",
+  "gain_pass": false,
+  "gate": "C5b",
+  "historical_c5_sha_ok": true,
+  "prediction_match": true,
+  "predictions": {
+    "D1_worlds_unseen": true,
+    "D2_same_public_points": true,
+    "D3_same_candidate_visibility": true,
+    "D4_same_budget": true,
+    "D5_same_evaluator": true,
+    "D6_no_leak": true,
+    "D7_representation_not_rename": true,
+    "D8_no_target_template": true,
+    "D9_verdict_executable": true
+  },
+  "replication": "results/C5b_B1_replication.json",
+  "replication_byte_identical": true,
+  "replication_sha256": "5122d32465952f06a48e393d8bd43cda1e5ebb2a2309561c3f43e7565978f376",
+  "run1": "results/C5b_B1_run1.json",
+  "run1_sha256": "5122d32465952f06a48e393d8bd43cda1e5ebb2a2309561c3f43e7565978f376",
+  "run2": "results/C5b_B1_run2.json",
+  "run2_sha256": "5122d32465952f06a48e393d8bd43cda1e5ebb2a2309561c3f43e7565978f376",
+  "sub_reason": "AMBIGUOUS_VARIANT_SET",
+  "unit": "C5b-1 本地执行",
+  "verdict": "C5B_NO_GAIN",
+  "verdict_effective": "C5B_NO_GAIN"
+}

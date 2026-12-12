@@ -1,0 +1,29 @@
+{
+  "core_pass": false,
+  "diffs": {
+    "c3_affine_world": 10.0,
+    "c3_const_world": 0.0,
+    "c3_quadratic_world": 0.0
+  },
+  "double_run_byte_identical": true,
+  "gate": "C3",
+  "prediction_match": true,
+  "predictions": {
+    "D1_strict_improvement": true,
+    "D2_all_non_negative": true,
+    "D3_total_positive": true,
+    "D4_budget_info_matched": true,
+    "D5_active_improvement": true,
+    "D6_independent_replication": false,
+    "D7_contract_tests_green": true,
+    "D8_append_only": true
+  },
+  "run1": "results/C3_run1.json",
+  "run1_sha256": "9813b6e689c08087513c656aa9a8093f3ba23c792db8b21286b3aa041b51cfeb",
+  "run2": "results/C3_run2.json",
+  "run2_sha256": "9813b6e689c08087513c656aa9a8093f3ba23c792db8b21286b3aa041b51cfeb",
+  "scope": "three unseen worlds; strict improvement on one; all non-negative; total positive; D6 replication deferred to C3-2",
+  "total_diff": 10.0,
+  "unit": "C3-1 正迁移实验实现与执行",
+  "verdict": "REPLICATION_MISSING"
+}

@@ -1,0 +1,21 @@
+{
+  "core_pass": true,
+  "double_run_byte_identical": true,
+  "gate": "C5",
+  "prediction_match": true,
+  "predictions": {
+    "D1_budget_info_matched": true,
+    "D2_g1_improves_over_g0": true,
+    "D3_g2_not_worse_than_g1": true,
+    "D4_g3_not_worse_than_g2": true,
+    "D5_saturated_after_g1": true
+  },
+  "replication": "results/C5_replication.json",
+  "replication_byte_identical": true,
+  "replication_sha256": "ccb0672c7180b786c30ff70c81fa4f6e3a6a8f2dec3f8c99633a984328dfd286",
+  "run1": "results/C5_run1.json",
+  "run1_sha256": "ccb0672c7180b786c30ff70c81fa4f6e3a6a8f2dec3f8c99633a984328dfd286",
+  "run2": "results/C5_run2.json",
+  "run2_sha256": "ccb0672c7180b786c30ff70c81fa4f6e3a6a8f2dec3f8c99633a984328dfd286",
+  "verdict": "C5_SATURATED_AFTER_G1"
+}

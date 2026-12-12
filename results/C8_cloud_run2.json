@@ -1,0 +1,1564 @@
+{
+  "branch_verdicts": {
+    "E1": "C8_BRANCH_PASS_SCOPED",
+    "E2": "C8_BRANCH_PASS_SCOPED",
+    "E3": "C8_BRANCH_PASS_SCOPED"
+  },
+  "branches": {
+    "E1": {
+      "branch": "E1",
+      "branch_pass": true,
+      "columns": [
+        "OLD_old",
+        "NAIVE_old",
+        "RECEIVER_old",
+        "OLD_new",
+        "NAIVE_new",
+        "RECEIVER_new"
+      ],
+      "diffs": {
+        "c8_e1_decay_world": 3.675170298635,
+        "c8_e1_fast_world": 2.561754661454,
+        "c8_e1_growth_world": 4.866466311764
+      },
+      "frozen_grid": [
+        -1.0,
+        -0.5,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "new_candidate": "exp_basis_v1",
+      "predictions": {
+        "D1_worlds_unseen": true,
+        "D2_same_public_points": true,
+        "D3_same_candidate_visibility": true,
+        "D4_same_budget": true,
+        "D5_same_evaluator": true,
+        "D6_no_leak": true,
+        "D7_representation_not_rename": true,
+        "D8_no_target_template": true,
+        "D9_verdict_executable": true
+      },
+      "sub_reason": null,
+      "total_gain": 11.103391271853,
+      "verdict": "C8_BRANCH_PASS_SCOPED",
+      "world_order": [
+        "c8_e1_decay_world",
+        "c8_e1_growth_world",
+        "c8_e1_fast_world"
+      ],
+      "worlds": {
+        "c8_e1_decay_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 6.324829701365,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.839397205857
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_decay_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 6.324829701365,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.839397205857
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_decay_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 3.675170298635,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.839397205857
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_decay_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 3.675170298635,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.839397205857
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_decay_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "exp_basis_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.839397205857
+              ],
+              [
+                6.0,
+                2.012393760883
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1",
+              "probe x=6 y=2.01239",
+              "consistent=exp_basis_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_decay_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 3.675170298635,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.839397205857
+              ],
+              [
+                6.0,
+                2.012393760883
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=2.01239",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_decay_world"
+          }
+        },
+        "c8_e1_fast_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 8.12648128831,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.541341132946
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_fast_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 8.12648128831,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.541341132946
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_fast_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 2.561754661454,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.541341132946
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_fast_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 2.561754661454,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.541341132946
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_fast_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "exp_basis_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.541341132946
+              ],
+              [
+                6.0,
+                3.000024576849
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1",
+              "probe x=6 y=3.00002",
+              "consistent=exp_basis_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_fast_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 2.561754661454,
+            "observations": [
+              [
+                0.0,
+                7.0
+              ],
+              [
+                1.0,
+                3.541341132946
+              ],
+              [
+                6.0,
+                3.000024576849
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=3.00002",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_fast_world"
+          }
+        },
+        "c8_e1_growth_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 5.133533688236,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.47308190605
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_growth_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 5.133533688236,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.47308190605
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_growth_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 4.866466311764,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.47308190605
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_growth_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 4.866466311764,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.47308190605
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_growth_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "exp_basis_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.47308190605
+              ],
+              [
+                6.0,
+                29.128305384782
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1,exp_basis_v1",
+              "probe x=6 y=29.1283",
+              "consistent=exp_basis_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e1_growth_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 4.866466311764,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.47308190605
+              ],
+              [
+                6.0,
+                29.128305384782
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=29.1283",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e1_growth_world"
+          }
+        }
+      }
+    },
+    "E2": {
+      "branch": "E2",
+      "branch_pass": true,
+      "columns": [
+        "OLD_old",
+        "NAIVE_old",
+        "RECEIVER_old",
+        "OLD_new",
+        "NAIVE_new",
+        "RECEIVER_new"
+      ],
+      "diffs": {
+        "c8_e2_sqrt1_world": 9.481981995486,
+        "c8_e2_sqrt2_world": 10.387633325443,
+        "c8_e2_sqrt3_world": 10.389816826163
+      },
+      "frozen_grid": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "new_candidate": "sqrt_basis_v1",
+      "predictions": {
+        "D1_worlds_unseen": true,
+        "D2_same_public_points": true,
+        "D3_same_candidate_visibility": true,
+        "D4_same_budget": true,
+        "D5_same_evaluator": true,
+        "D6_no_leak": true,
+        "D7_representation_not_rename": true,
+        "D8_no_target_template": true,
+        "D9_verdict_executable": true
+      },
+      "sub_reason": null,
+      "total_gain": 30.259432147092,
+      "verdict": "C8_BRANCH_PASS_SCOPED",
+      "world_order": [
+        "c8_e2_sqrt2_world",
+        "c8_e2_sqrt1_world",
+        "c8_e2_sqrt3_world"
+      ],
+      "worlds": {
+        "c8_e2_sqrt1_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.518018004514,
+            "observations": [
+              [
+                0.0,
+                3.5
+              ],
+              [
+                1.0,
+                2.87867965644
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt1_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.518018004514,
+            "observations": [
+              [
+                0.0,
+                3.5
+              ],
+              [
+                1.0,
+                2.87867965644
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt1_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 9.481981995486,
+            "observations": [
+              [
+                0.0,
+                3.5
+              ],
+              [
+                1.0,
+                2.87867965644
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,sqrt_basis_v1,sqrt_basis_v1,sqrt_basis_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt1_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 9.481981995486,
+            "observations": [
+              [
+                0.0,
+                3.5
+              ],
+              [
+                1.0,
+                2.87867965644
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt1_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "sqrt_basis_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                3.5
+              ],
+              [
+                1.0,
+                2.87867965644
+              ],
+              [
+                6.0,
+                1.031373033403
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,sqrt_basis_v1,sqrt_basis_v1,sqrt_basis_v1",
+              "probe x=6 y=1.03137",
+              "consistent=sqrt_basis_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt1_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 9.481981995486,
+            "observations": [
+              [
+                0.0,
+                3.5
+              ],
+              [
+                1.0,
+                2.87867965644
+              ],
+              [
+                6.0,
+                1.031373033403
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=1.03137",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt1_world"
+          }
+        },
+        "c8_e2_sqrt2_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.387633325443,
+            "observations": [
+              [
+                0.0,
+                3.828427124746
+              ],
+              [
+                1.0,
+                4.464101615138
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt2_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.387633325443,
+            "observations": [
+              [
+                0.0,
+                3.828427124746
+              ],
+              [
+                1.0,
+                4.464101615138
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt2_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 10.387633325443,
+            "observations": [
+              [
+                0.0,
+                3.828427124746
+              ],
+              [
+                1.0,
+                4.464101615138
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,sqrt_basis_v1,sqrt_basis_v1,sqrt_basis_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt2_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 10.387633325443,
+            "observations": [
+              [
+                0.0,
+                3.828427124746
+              ],
+              [
+                1.0,
+                4.464101615138
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt2_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "sqrt_basis_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                3.828427124746
+              ],
+              [
+                1.0,
+                4.464101615138
+              ],
+              [
+                6.0,
+                6.656854249492
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,sqrt_basis_v1,sqrt_basis_v1,sqrt_basis_v1",
+              "probe x=6 y=6.65685",
+              "consistent=sqrt_basis_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt2_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 10.387633325443,
+            "observations": [
+              [
+                0.0,
+                3.828427124746
+              ],
+              [
+                1.0,
+                4.464101615138
+              ],
+              [
+                6.0,
+                6.656854249492
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=6.65685",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt2_world"
+          }
+        },
+        "c8_e2_sqrt3_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.389816826163,
+            "observations": [
+              [
+                0.0,
+                3.196152422707
+              ],
+              [
+                1.0,
+                4.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt3_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.389816826163,
+            "observations": [
+              [
+                0.0,
+                3.196152422707
+              ],
+              [
+                1.0,
+                4.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt3_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 10.389816826163,
+            "observations": [
+              [
+                0.0,
+                3.196152422707
+              ],
+              [
+                1.0,
+                4.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,sqrt_basis_v1,sqrt_basis_v1,sqrt_basis_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt3_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 10.389816826163,
+            "observations": [
+              [
+                0.0,
+                3.196152422707
+              ],
+              [
+                1.0,
+                4.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt3_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "sqrt_basis_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                3.196152422707
+              ],
+              [
+                1.0,
+                4.0
+              ],
+              [
+                6.0,
+                7.0
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,sqrt_basis_v1,sqrt_basis_v1,sqrt_basis_v1",
+              "probe x=6 y=7",
+              "consistent=sqrt_basis_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e2_sqrt3_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 10.389816826163,
+            "observations": [
+              [
+                0.0,
+                3.196152422707
+              ],
+              [
+                1.0,
+                4.0
+              ],
+              [
+                6.0,
+                7.0
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=7",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e2_sqrt3_world"
+          }
+        }
+      }
+    },
+    "E3": {
+      "branch": "E3",
+      "branch_pass": true,
+      "columns": [
+        "OLD_old",
+        "NAIVE_old",
+        "RECEIVER_old",
+        "OLD_new",
+        "NAIVE_new",
+        "RECEIVER_new"
+      ],
+      "diffs": {
+        "c8_e3_pole2_world": 9.726785714286,
+        "c8_e3_pole3_world": 9.064285714286,
+        "c8_e3_pole4_world": 9.692956349206
+      },
+      "frozen_grid": [
+        2.0,
+        3.0,
+        4.0
+      ],
+      "new_candidate": "pole_shift_v1",
+      "predictions": {
+        "D1_worlds_unseen": true,
+        "D2_same_public_points": true,
+        "D3_same_candidate_visibility": true,
+        "D4_same_budget": true,
+        "D5_same_evaluator": true,
+        "D6_no_leak": true,
+        "D7_representation_not_rename": true,
+        "D8_no_target_template": true,
+        "D9_verdict_executable": true
+      },
+      "sub_reason": null,
+      "total_gain": 28.484027777778,
+      "verdict": "C8_BRANCH_PASS_SCOPED",
+      "world_order": [
+        "c8_e3_pole2_world",
+        "c8_e3_pole3_world",
+        "c8_e3_pole4_world"
+      ],
+      "worlds": {
+        "c8_e3_pole2_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.273214285714,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.333333333333
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole2_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.273214285714,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.333333333333
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole2_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 9.726785714286,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.333333333333
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,pole_shift_v1,pole_shift_v1,pole_shift_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole2_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 9.726785714286,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.333333333333
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole2_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "pole_shift_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.333333333333
+              ],
+              [
+                6.0,
+                6.125
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,pole_shift_v1,pole_shift_v1,pole_shift_v1",
+              "probe x=6 y=6.125",
+              "consistent=pole_shift_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole2_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 9.726785714286,
+            "observations": [
+              [
+                0.0,
+                0.5
+              ],
+              [
+                1.0,
+                1.333333333333
+              ],
+              [
+                6.0,
+                6.125
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=6.125",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole2_world"
+          }
+        },
+        "c8_e3_pole3_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.935714285714,
+            "observations": [
+              [
+                0.0,
+                0.666666666667
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole3_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.935714285714,
+            "observations": [
+              [
+                0.0,
+                0.666666666667
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole3_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 9.064285714286,
+            "observations": [
+              [
+                0.0,
+                0.666666666667
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,pole_shift_v1,pole_shift_v1,pole_shift_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole3_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 9.064285714286,
+            "observations": [
+              [
+                0.0,
+                0.666666666667
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole3_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "pole_shift_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                0.666666666667
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                6.0,
+                4.888888888889
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,pole_shift_v1,pole_shift_v1,pole_shift_v1",
+              "probe x=6 y=4.88889",
+              "consistent=pole_shift_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole3_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 9.064285714286,
+            "observations": [
+              [
+                0.0,
+                0.666666666667
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                6.0,
+                4.888888888889
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=4.88889",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole3_world"
+          }
+        },
+        "c8_e3_pole4_world": {
+          "NAIVE_new": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.307043650794,
+            "observations": [
+              [
+                0.0,
+                0.25
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole4_world"
+          },
+          "NAIVE_old": {
+            "abstained": false,
+            "arm": "NAIVE",
+            "chosen": "affine",
+            "mae": 0.307043650794,
+            "observations": [
+              [
+                0.0,
+                0.25
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "chosen_by_prior=affine",
+              "ambiguity_ignored"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole4_world"
+          },
+          "OLD_new": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 9.692956349206,
+            "observations": [
+              [
+                0.0,
+                0.25
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit,pole_shift_v1,pole_shift_v1,pole_shift_v1",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole4_world"
+          },
+          "OLD_old": {
+            "abstained": true,
+            "arm": "OLD",
+            "chosen": null,
+            "mae": 9.692956349206,
+            "observations": [
+              [
+                0.0,
+                0.25
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            "probes": [],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "ambiguous_without_probe",
+              "fallback=quadratic_unit"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole4_world"
+          },
+          "RECEIVER_new": {
+            "abstained": false,
+            "arm": "RECEIVER",
+            "chosen": "pole_shift_v1",
+            "mae": 0.0,
+            "observations": [
+              [
+                0.0,
+                0.25
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                6.0,
+                5.5
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit,pole_shift_v1,pole_shift_v1,pole_shift_v1",
+              "probe x=6 y=5.5",
+              "consistent=pole_shift_v1"
+            ],
+            "visibility": "new",
+            "world": "c8_e3_pole4_world"
+          },
+          "RECEIVER_old": {
+            "abstained": true,
+            "arm": "RECEIVER",
+            "chosen": null,
+            "mae": 9.692956349206,
+            "observations": [
+              [
+                0.0,
+                0.25
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                6.0,
+                5.5
+              ]
+            ],
+            "probes": [
+              6.0
+            ],
+            "trace": [
+              "consistent=affine,quadratic_unit",
+              "probe x=6 y=5.5",
+              "consistent=none",
+              "no_consistent_candidate"
+            ],
+            "visibility": "old",
+            "world": "c8_e3_pole4_world"
+          }
+        }
+      }
+    }
+  },
+  "experiment": "c8",
+  "preregistration": "docs/0037_预注册_C8_族外失败形状新表示_2026-12-01.md",
+  "scope": "three in-family representations E1/E2/E3; nine unseen synthetic worlds; six columns; same budget/info/evaluator; target truth hidden",
+  "total_gain": {
+    "E1": 11.103391271853,
+    "E2": 30.259432147092,
+    "E3": 28.484027777778
+  }
+}

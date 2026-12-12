@@ -1,0 +1,18 @@
+{
+  "apparatus_ok": true,
+  "branch": "B1",
+  "cloud_sha256": "5122d32465952f06a48e393d8bd43cda1e5ebb2a2309561c3f43e7565978f376",
+  "double_run_byte_identical": true,
+  "evidence": [
+    "results/C5b_B1_cloud_run1.json",
+    "results/C5b_B1_cloud_run2.json",
+    "results/C5b_B1_cloud_replication.json"
+  ],
+  "gate": "C5b",
+  "local_reference_sha256": "5122d32465952f06a48e393d8bd43cda1e5ebb2a2309561c3f43e7565978f376",
+  "node": "cloud-root-1.92.100.86",
+  "prediction_match": true,
+  "replication_byte_identical": true,
+  "sub_reason": "AMBIGUOUS_VARIANT_SET",
+  "verdict": "C5B_NO_GAIN"
+}

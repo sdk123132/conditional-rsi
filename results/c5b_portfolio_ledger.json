@@ -1,0 +1,104 @@
+{
+  "branch_order": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8"
+  ],
+  "entries": [
+    {
+      "branch": "B1",
+      "evidence": [],
+      "prereg": "docs/0023_预注册_C5b_表示扩展_2026-12-01.md",
+      "state": "preregistered"
+    },
+    {
+      "branch": "B1",
+      "evidence": [],
+      "state": "worlds_frozen"
+    },
+    {
+      "branch": "B1",
+      "evidence": [
+        "docs/0024_结果_C5b_B1本地执行_2026-12-01.md"
+      ],
+      "state": "implemented"
+    },
+    {
+      "branch": "B1",
+      "evidence": [
+        "results/C5b_B1_run1.json",
+        "results/C5b_B1_run2.json",
+        "results/C5b_B1_replication.json",
+        "results/C5b_B1_cloud_adjudication.json"
+      ],
+      "state": "executed"
+    },
+    {
+      "branch": "B1",
+      "evidence": [
+        "results/C5b_B1_adjudication.json",
+        "results/C5b_B1_cloud_adjudication.json"
+      ],
+      "state": "adjudicated",
+      "sub_reason": "AMBIGUOUS_VARIANT_SET",
+      "verdict": "C5B_NO_GAIN"
+    },
+    {
+      "branch": "B2",
+      "evidence": [],
+      "prereg": "docs/0028_预注册_C5b_B2有理函数_2026-12-01.md",
+      "state": "preregistered"
+    },
+    {
+      "branch": "B2",
+      "evidence": [],
+      "state": "worlds_frozen"
+    },
+    {
+      "branch": "B2",
+      "evidence": [
+        "docs/0028_预注册_C5b_B2有理函数_2026-12-01.md"
+      ],
+      "state": "implemented"
+    },
+    {
+      "branch": "B2",
+      "evidence": [
+        "results/C5b_B2_cloud_run1.json",
+        "results/C5b_B2_cloud_run2.json",
+        "results/C5b_B2_cloud_replication.json"
+      ],
+      "state": "executed"
+    },
+    {
+      "branch": "B2",
+      "evidence": [
+        "results/C5b_B2_cloud_adjudication.json",
+        "docs/0029_结果_C5b_B2有理函数通过_2026-12-01.md"
+      ],
+      "state": "adjudicated",
+      "sub_reason": null,
+      "verdict": "C5B_GAIN_PASS_SCOPED"
+    }
+  ],
+  "phase": "C5b",
+  "project": "14_条件承接RSI",
+  "schema_version": 1,
+  "worlds": {
+    "B1": [
+      "c5b_b1_stepdown_world",
+      "c5b_b1_stepup_world",
+      "c5b_b1_plateau_world"
+    ],
+    "B2": [
+      "c5b_b2_hyperbola_world",
+      "c5b_b2_decay_world",
+      "c5b_b2_shift_world"
+    ]
+  }
+}

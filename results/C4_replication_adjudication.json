@@ -1,0 +1,30 @@
+{
+  "base": "results/C4_run1.json",
+  "base_sha256": "c628fd68805fd9d12b7376fa4d82a5e125ef24bf796c6efd6da7a70138585397",
+  "byte_identical_to_base": true,
+  "core_pass": true,
+  "diffs": {
+    "c4_affine_world": 0.0,
+    "c4_offset_world": 10.0,
+    "c4_quadratic_world": 0.0
+  },
+  "double_build_identical": true,
+  "gate": "C4",
+  "predictions": {
+    "E1_descendant_better": true,
+    "E2_all_non_negative": true,
+    "E3_quality_not_retention": true,
+    "E4_budget_info_matched": true,
+    "E5_multigen_strict": true,
+    "E6_independent_replication": true,
+    "E7_contract_tests_green": true,
+    "E8_append_only": true
+  },
+  "replication": "results/C4_replication.json",
+  "replication_sha256": "c628fd68805fd9d12b7376fa4d82a5e125ef24bf796c6efd6da7a70138585397",
+  "scope": "independent re-derivation of the frozen C4 readout; byte + value identical; append-only; no C5 claim",
+  "total_diff": 10.0,
+  "unit": "C4-2 独立复现",
+  "value_identical_to_base": true,
+  "verdict": "C4_CROSS_GENERATION_GAIN_SCOPED"
+}

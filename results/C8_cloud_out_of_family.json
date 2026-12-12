@@ -1,0 +1,385 @@
+{
+  "cross_matrix": {
+    "E1": {
+      "c8_e2_sqrt1_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.481981995486,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.481981995486,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e2_sqrt2_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 10.387633325443,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 10.387633325443,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e2_sqrt3_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 10.389816826163,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 10.389816826163,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e3_pole2_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.726785714286,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.726785714286,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e3_pole3_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.064285714286,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.064285714286,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e3_pole4_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.692956349206,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.692956349206,
+        "old_probes": [
+          6.0
+        ]
+      }
+    },
+    "E2": {
+      "c8_e1_decay_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 3.675170298635,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 3.675170298635,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e1_fast_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 2.561754661454,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 2.561754661454,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e1_growth_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 4.866466311764,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 4.866466311764,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e3_pole2_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.726785714286,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.726785714286,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e3_pole3_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.064285714286,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.064285714286,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e3_pole4_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.692956349206,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.692956349206,
+        "old_probes": [
+          6.0
+        ]
+      }
+    },
+    "E3": {
+      "c8_e1_decay_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 3.675170298635,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 3.675170298635,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e1_fast_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 2.561754661454,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 2.561754661454,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e1_growth_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 4.866466311764,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 4.866466311764,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e2_sqrt1_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.481981995486,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.481981995486,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e2_sqrt2_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 10.387633325443,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 10.387633325443,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "c8_e2_sqrt3_world": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 10.389816826163,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 10.389816826163,
+        "old_probes": [
+          6.0
+        ]
+      }
+    }
+  },
+  "cross_regression": false,
+  "experiment": "c8-2",
+  "independent_implementation": true,
+  "out_of_family": {
+    "c8_x_log_shift_world": {
+      "E1": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 10.857849171958,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 10.857849171958,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "E2": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 10.857849171958,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 10.857849171958,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "E3": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 10.857849171958,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 10.857849171958,
+        "old_probes": [
+          6.0
+        ]
+      }
+    },
+    "c8_x_mixed_exp_sqrt_world": {
+      "E1": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.01417234457,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.01417234457,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "E2": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.01417234457,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.01417234457,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "E3": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 9.01417234457,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 9.01417234457,
+        "old_probes": [
+          6.0
+        ]
+      }
+    },
+    "c8_x_piecewise_quad_world": {
+      "E1": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 4.75,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 4.75,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "E2": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 4.75,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 4.75,
+        "old_probes": [
+          6.0
+        ]
+      },
+      "E3": {
+        "gain": 0.0,
+        "new_chosen": "quadratic_unit_fallback",
+        "new_mae": 4.75,
+        "new_probes": [
+          6.0
+        ],
+        "old_chosen": "quadratic_unit_fallback",
+        "old_mae": 4.75,
+        "old_probes": [
+          6.0
+        ]
+      }
+    }
+  },
+  "out_of_family_gains": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "scope": "cross-representation matrix + three unified out-of-family worlds; same budget/info/evaluator",
+  "verdict": "C8_GENERALIZATION_BOUNDED"
+}

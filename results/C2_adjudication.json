@@ -1,0 +1,21 @@
+{
+  "active_worlds": 2,
+  "core_pass": false,
+  "double_run_byte_identical": true,
+  "gate": "C2",
+  "predictions": {
+    "B1_receiver_not_worse": true,
+    "B2_active_selection": true,
+    "B3_budget_info_matched": true,
+    "B4_double_build_identical": true,
+    "B5_independent_replication": false,
+    "B6_contract_tests_green": true,
+    "B7_append_only": true
+  },
+  "run1": "results/C2_run1.json",
+  "run1_sha256": "7f262b14a6511c7e37f1b4d0992e90bc14d82a33cac9cd25582caef989e89a1f",
+  "run2": "results/C2_run2.json",
+  "run2_sha256": "7f262b14a6511c7e37f1b4d0992e90bc14d82a33cac9cd25582caef989e89a1f",
+  "scope": "three unseen worlds; receiver not worse than old; active selection on two; double-run identical; B5 independent replication deferred to C2-2",
+  "verdict": "REPLICATION_MISSING"
+}

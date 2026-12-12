@@ -1,0 +1,48 @@
+{
+  "experiment": "C7-2",
+  "independent_implementation": true,
+  "new_candidate": "rational_quad_v1",
+  "scope": "three out-of-family worlds; same budget/info/evaluator",
+  "verdict": "C7_GENERALIZATION_BOUNDED",
+  "worlds": {
+    "c7_denom_shift_quad_world": {
+      "gain": 0.0,
+      "new_chosen": "quadratic_unit",
+      "new_mae": 7.777678571429,
+      "new_probes": [
+        6.0
+      ],
+      "old_chosen": "quadratic_unit",
+      "old_mae": 7.777678571429,
+      "old_probes": [
+        6.0
+      ]
+    },
+    "c7_exp_shift_world": {
+      "gain": 0.0,
+      "new_chosen": "quadratic_unit",
+      "new_mae": 8.262249514597,
+      "new_probes": [
+        6.0
+      ],
+      "old_chosen": "quadratic_unit",
+      "old_mae": 8.262249514597,
+      "old_probes": [
+        6.0
+      ]
+    },
+    "c7_sqrt_shift_world": {
+      "gain": 0.0,
+      "new_chosen": "quadratic_unit",
+      "new_mae": 10.690690672686,
+      "new_probes": [
+        6.0
+      ],
+      "old_chosen": "quadratic_unit",
+      "old_mae": 10.690690672686,
+      "old_probes": [
+        6.0
+      ]
+    }
+  }
+}

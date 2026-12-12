@@ -1,0 +1,17 @@
+{
+  "core_pass": true,
+  "double_run_byte_identical": true,
+  "gate": "C0",
+  "predictions": {
+    "P1_negative_transfer_channel": true,
+    "P2_naive_errors": true,
+    "P3_old_errors": true,
+    "P4_receiver_correct": true,
+    "P5_probe_counts": true
+  },
+  "run1": "results/C0_apparatus_run1.json",
+  "run1_sha256": "100a166b52862554dc97fdfd0ae0acf70fbc35cb7ef997bd4bb8ba5064610572",
+  "run2": "results/C0_apparatus_run2.json",
+  "run2_sha256": "100a166b52862554dc97fdfd0ae0acf70fbc35cb7ef997bd4bb8ba5064610572",
+  "verdict": "C0_DISCRIMINATION_PASS_SCOPED"
+}

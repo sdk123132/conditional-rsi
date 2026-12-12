@@ -1,0 +1,13 @@
+{
+  "branch": "B2",
+  "evidence": [
+    "results/C5b_B2_local_run1.json",
+    "results/C5b_B2_local_run2.json",
+    "results/C5b_B2_local_replication.json"
+  ],
+  "gate": "C5b",
+  "kind": "post_audit_local_reproduction",
+  "sha256": "a0de652ee8ca007fbc8a56693c930d3b7bf818156fc3a5e06aae8bffeec476f9",
+  "total_gain": 33.95,
+  "verdict": "C5B_BRANCH_PASS_SCOPED"
+}

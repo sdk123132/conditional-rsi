@@ -1,0 +1,20 @@
+{
+  "core_pass": true,
+  "double_run_byte_identical": true,
+  "gate": "C1",
+  "predictions": {
+    "A1_abstain_without_budget": true,
+    "A2_evidence_over_strong_prior": true,
+    "A3_normal_affine": true,
+    "A4_legal_probes_only": true,
+    "A5_trace_hides_holdout": true,
+    "A6_double_build_identical": true,
+    "A7_contract_tests_green": true
+  },
+  "run1": "results\\C1_run1.json",
+  "run1_sha256": "1681bf3ffc35110eecf4d777fcaebf452d178ded08084feb62cb2223f34ecc58",
+  "run2": "results\\C1_run2.json",
+  "run2_sha256": "1681bf3ffc35110eecf4d777fcaebf452d178ded08084feb62cb2223f34ecc58",
+  "scope": "conditional gating only; no transfer or generalization claim",
+  "verdict": "C1_CONDITIONAL_RECEPTION_PASS_SCOPED"
+}
